@@ -1,1 +1,1 @@
-V004 : ellipse, Z-depth importée, hybride, points de protection. Masques approximatifs, pas de segmentation automatique. Test iOS requis.
+V005 expérimentale. Générer Z-depth IA : premier usage en ligne, modèle externe Transformers.js 3.7.2 / Depth Anything V2 Small q8 WASM. Cache navigateur et service worker; autonomie IA non vérifiée. Import manuel conservé. Aucun modèle fourni dans le ZIP. Test iPhone requis. Photo traitée localement.
