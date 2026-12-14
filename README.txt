@@ -1,2 +1,1 @@
-ATELIER PHOTO V002
-Remplacer les fichiers du dépôt à la racine. Proxy 320 px pendant manipulation, 960 px au relâchement. A01 mis en cache pour F01. Export original. Tests iOS requis.
+V003 : upscale interpolation canvas, focus ellipse (flou approximatif), HSL huit familles. Export limité à 16 MP. Z-depth et sélection multiple non intégrés. Tester sur iPhone. Remplacer les quatre fichiers à la racine GitHub.
