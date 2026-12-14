@@ -1,1 +1,1 @@
-V003 : upscale interpolation canvas, focus ellipse (flou approximatif), HSL huit familles. Export limité à 16 MP. Z-depth et sélection multiple non intégrés. Tester sur iPhone. Remplacer les quatre fichiers à la racine GitHub.
+V004 : ellipse, Z-depth importée, hybride, points de protection. Masques approximatifs, pas de segmentation automatique. Test iOS requis.
