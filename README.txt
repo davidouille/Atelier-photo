@@ -1,1 +1,1 @@
-V006 — essai correctif IA. Premier calcul en ligne. Deux sources moteur, WASM mono-thread, diagnostic de chargement. Cache local non garanti avant test en mode avion. Photos traitées localement. Import manuel conservé.
+V007 — diagnostic Z-depth, indicateur réseau, cache réseau prioritaire avec secours hors ligne. Importer les quatre fichiers sur GitHub. Moteur IA inchangé, test Safari iPhone requis. Sauvegarder le projet avant mise à jour.
