@@ -1,1 +1,1 @@
-V005 expérimentale. Générer Z-depth IA : premier usage en ligne, modèle externe Transformers.js 3.7.2 / Depth Anything V2 Small q8 WASM. Cache navigateur et service worker; autonomie IA non vérifiée. Import manuel conservé. Aucun modèle fourni dans le ZIP. Test iPhone requis. Photo traitée localement.
+V006 — essai correctif IA. Premier calcul en ligne. Deux sources moteur, WASM mono-thread, diagnostic de chargement. Cache local non garanti avant test en mode avion. Photos traitées localement. Import manuel conservé.
