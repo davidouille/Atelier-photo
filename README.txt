@@ -1,1 +1,1 @@
-V007 — diagnostic Z-depth, indicateur réseau, cache réseau prioritaire avec secours hors ligne. Importer les quatre fichiers sur GitHub. Moteur IA inchangé, test Safari iPhone requis. Sauvegarder le projet avant mise à jour.
+V008 : test Depth Anything V2 Small ONNX monofichier (27,3 Mo), ancien modèle disponible. Même runtime WASM pour isoler la variable modèle. Diagnostic conservé. Test iPhone requis.
