@@ -1,1 +1,1 @@
-V011 : test Depth Anything V2 Small ONNX monofichier (27,3 Mo), ancien modèle disponible. Même runtime WASM pour isoler la variable modèle. Diagnostic conservé. Test iPhone requis.
+V012 — Focus multi-masques, sélection par profondeur, température, débruitage et aperçu local. Expérimental iPhone.
